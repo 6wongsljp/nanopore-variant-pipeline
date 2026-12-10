@@ -1,0 +1,18 @@
+{
+  "sample": "HG002",
+  "sequencing_release": "ONT GIAB 2025.01 SUP, R10.4.1/E8.2 400 bps, basecaller model family v5.0.0",
+  "source_cram": "https://ont-open-data.s3.amazonaws.com/giab_2025.01/analysis/wf-human-variation/sup/HG002/PAW70337/output/SAMPLE.haplotagged.cram",
+  "source_cram_bytes": 98734033761,
+  "reference": "NCBI GCA_000001405.15 GRCh38 no-alt analysis set; exact SN/LN/M5 agreement for all 195 CRAM contigs",
+  "truth": "GIAB HG002 v4.2.1 GRCh38 confident calls and confident BED",
+  "retrieval_region_1based_inclusive": "chr20:9900000-12100000",
+  "flank_bp_each_side": 100000,
+  "scoring_region_1based_inclusive": "chr20:10000000-12000000",
+  "effective_bed": "Scoring region intersected with the GIAB confident BED; merged, 0-based half-open",
+  "depth_condition": "As retrieved; fraction 1.0, seed 42",
+  "aligner": "minimap2 2.28, map-ont, full matched reference; 500M multipart index and split-prefix",
+  "caller": "Clair3 Bioconda 1.0.10 with TensorFlow 2.8.0 and official ONT Rerio r1041_e82_400bps_sup_v500 TensorFlow checkpoints",
+  "comparator": "hap.py 0.3.15 with RTG vcfeval 3.12.1; aggregate PASS rows from extended CSV; QUERY.UNK excluded from precision",
+  "workflow": "Nextflow 24.04.4, native Linux x86_64; container profiles not tested",
+  "training_overlap": "Unknown; not a held-out generalization estimate"
+}

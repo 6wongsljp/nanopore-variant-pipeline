@@ -1,0 +1,26 @@
+# Private experiment records and local dependencies
+.experiment/
+.venv/
+.tools/
+.cache/
+models/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.DS_Store
+
+# Scientific inputs and generated runs (small tests/fixtures remain trackable)
+data/
+results/
+runs/
+work/
+pilot-work/
+.nextflow/
+.nextflow.log*
+
+# Credentials must never be versioned
+.env
+.env.*
+!.env.example

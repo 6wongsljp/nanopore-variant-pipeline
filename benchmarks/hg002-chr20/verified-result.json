@@ -1,0 +1,120 @@
+{
+  "comparison_engine": "hap.py 0.3.15 with RTG vcfeval 3.12.1",
+  "depth": {
+    "definition": "samtools depth -a -b effective_eval.bed on the realigned BAM; default depth filters",
+    "evaluable_bases": 1966225,
+    "fraction_ge_10x": 0.9998433546516803,
+    "mean_depth": 50.282664496687815,
+    "median_depth_lower_rank": 50,
+    "zero_depth_bases": 71
+  },
+  "effective_bed_sha256": "6c5d92e7ef6cef56568b25154dcfe45eebaec8a796a755915143e8ee06856c27",
+  "fastq_input": {
+    "bases": 115912651,
+    "distinct_records": 6274,
+    "fastq_records_before_name_dedup": 6274,
+    "retrieval_region": "chr20:9900000-12100000",
+    "selection_exclude_flags": "0xF04",
+    "sha256": "083038a50a176cddb1600f1f35c27d352fe6cdfd63f82762be9f176827561a35",
+    "source": "local CRC-checked CRAI-selected public HG002 CRAM"
+  },
+  "metrics": {
+    "INDEL": {
+      "F1": 0.9262611615660536,
+      "FN": 37,
+      "FP": 25,
+      "TP": 390,
+      "TP_query": 390,
+      "TP_truth": 389,
+      "counts_origin": {
+        "FN": "TRUTH.FN",
+        "FP": "QUERY.FP",
+        "TP": "QUERY.TP",
+        "TP_query": "QUERY.TP",
+        "TP_truth": "TRUTH.TP",
+        "query_total": "QUERY.TOTAL",
+        "query_unknown": "QUERY.UNK",
+        "truth_total": "TRUTH.TOTAL"
+      },
+      "precision": 0.9397590361445783,
+      "query_total": 658,
+      "query_unknown": 243,
+      "recall": 0.9131455399061033,
+      "truth_total": 426
+    },
+    "SNP": {
+      "F1": 0.9984505123945487,
+      "FN": 5,
+      "FP": 3,
+      "TP": 2580,
+      "TP_query": 2580,
+      "TP_truth": 2576,
+      "counts_origin": {
+        "FN": "TRUTH.FN",
+        "FP": "QUERY.FP",
+        "TP": "QUERY.TP",
+        "TP_query": "QUERY.TP",
+        "TP_truth": "TRUTH.TP",
+        "query_total": "QUERY.TOTAL",
+        "query_unknown": "QUERY.UNK",
+        "truth_total": "TRUTH.TOTAL"
+      },
+      "precision": 0.9988385598141696,
+      "query_total": 3048,
+      "query_unknown": 465,
+      "recall": 0.9980627663696242,
+      "truth_total": 2581
+    }
+  },
+  "normalized_vcf_sha256": "650aa4fab4bf2f210559100936b59a04be14cf0bc69a3c08964146b9d169f019",
+  "qc": {
+    "bases": 115912651,
+    "max_length": 521850,
+    "mean_length": 18475.079853363084,
+    "mean_q": 42.167636412698386,
+    "n50": 29497,
+    "reads": 6274
+  },
+  "reference_identity": {
+    "CRAM_SN_LN_M5_records": 195,
+    "FASTA_SN_LN_M5_records": 195,
+    "all_equal": true,
+    "extra": [],
+    "mismatched": [],
+    "missing": []
+  },
+  "retrieval": {
+    "already_observed_payload_bytes": {
+      "crai": 585287,
+      "cram_prefix_and_diagnostic_probes": 393383,
+      "model_archive": 74586126,
+      "prior_rejected_regional_payload": 74154553,
+      "reference.fa.gz": 872949833,
+      "truth_bundle": 169404712
+    },
+    "construction": "original validated CRAM header, CRAI-selected complete CRC-verified physical containers, standard CRAM 3 EOF marker; local indexing and interval selection required downstream",
+    "crai_offset_bias_bytes": 63,
+    "etag": "\"063385a1990ece77949ed7ade65655b3-5886\"",
+    "index_sha256": "a1cf6da4f14a5760ebe66e537bb19983772585fbdb7d9d7d55189a8542993c90",
+    "input_payload_bytes_total": 1266228447,
+    "input_payload_cap": 10737418240,
+    "local_regional_cram_sha256": "6f24e0758d85ee7a150557d70302af7d56f19985e206cd3f58cf17f61a855e0b",
+    "range_payload_bytes": 74154553,
+    "ranges": [
+      [
+        87951522473,
+        88025677025
+      ]
+    ],
+    "selected_containers": 24,
+    "source_cram": "https://ont-open-data.s3.amazonaws.com/giab_2025.01/analysis/wf-human-variation/sup/HG002/PAW70337/output/SAMPLE.haplotagged.cram",
+    "whole_object_bytes": 98734033761
+  },
+  "runtime": "Native Linux x86_64; Docker and macOS calling not validated",
+  "scope": "HG002 ONT SUP regional alignment-selected integration benchmark; not held-out generalization",
+  "score_region": "chr20:10000000-12000000",
+  "workflow": {
+    "exit_code": 0,
+    "observed_stage_count": 11
+  }
+}
